@@ -1,0 +1,15 @@
+# Local tooling, recordings and generated output
+node_modules/
+coverage/
+dist/
+playwright-report/
+test-results/
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

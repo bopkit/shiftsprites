@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="104" viewBox="0 0 620 104" role="img" aria-labelledby="title">
+  <title id="title">ShiftSprites by BopKit</title>
+  <rect x="1" y="1" width="618" height="102" rx="51" fill="#241f34" stroke="#695479" stroke-width="2"/>
+  <g transform="translate(36 10)">
+    <path d="M37 9h7v15h-7zM0 41h12v22H0zm69 0h12v22H69z" fill="#fbac50"/>
+    <circle cx="40" cy="8" r="7" fill="#ffc466"/>
+    <rect x="8" y="18" width="65" height="57" rx="20" fill="#fff2d6"/>
+    <rect x="15" y="29" width="51" height="33" rx="13" fill="#231e35"/>
+    <path d="M27 39h6v13h-6zm21 0h6v13h-6z" fill="#d9fb81"/>
+  </g>
+  <g font-family="Verdana,DejaVu Sans,sans-serif" font-weight="bold">
+    <text x="135" y="69" fill="#fff2d6" font-size="51" textLength="317" lengthAdjust="spacingAndGlyphs">ShiftSprites</text>
+    <text x="473" y="63" fill="#ffcc80" font-size="18" textLength="112" lengthAdjust="spacingAndGlyphs">by BopKit</text>
+  </g>
+</svg>

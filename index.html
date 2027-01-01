@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ShiftSprites by BopKit · Game studio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="activity.js"></script>
+<script defer src="examples/game-studio/theme.js"></script>
+<script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="logo" viewBox="0 0 50 48" aria-hidden="true">
+      <path fill="#f8b64f" d="M22 1h6v9h-6zM1 20h6v15H1zm42 0h6v15h-6z"/>
+      <rect x="6" y="8" width="38" height="34" rx="12" fill="#fff3ca"/>
+      <rect x="11" y="15" width="28" height="20" rx="8" fill="#11282b"/>
+      <path fill="#ecff81" d="M17 21h4v8h-4zm12 0h4v8h-4z"/>
+    </svg>
+    <h1>ShiftSprites <span>by BopKit</span></h1>
+    <span class="tag">Local demo</span>
+    <button id="pause" type="button">Pause</button>
+  </header>
+  <section class="room" aria-label="Game studio">
+    <canvas id="scene" width="1921" height="819" aria-label="Game developers building Rooftop Radish in a sunny studio. Choose a character below to locate them."></canvas>
+    <p id="message" hidden>Room art unavailable. The crew controls below still work.</p>
+    <noscript>Enable JavaScript to run this local demo.</noscript>
+  </section>
+  <section class="panel" aria-labelledby="crew-title">
+    <div class="top">
+      <h2 id="crew-title">Game studio <span> / </span> Crew</h2>
+      <output id="status" aria-live="polite"></output>
+      <button id="connect" type="button">Disconnect</button>
+    </div>
+    <div id="crew" aria-label="Select a character"></div>
+    <div class="actions">
+      <div class="details"><strong id="name"></strong><span id="role"></span></div>
+      <button class="primary" id="toggle" type="button">Start shift</button>
+    </div>
+    <p id="caption">All activity is simulated. Lime lights show who’s on shift. The crew is building Rooftop Radish, a tiny platform game.</p>
+  </section>
+</main>
+</body>
+</html>
